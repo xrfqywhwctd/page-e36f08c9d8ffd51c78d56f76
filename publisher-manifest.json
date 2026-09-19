@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "6dcb6956988b76780b08e85b",
+  "owner": "xrfqywhwctd",
+  "repo": "page-e36f08c9d8ffd51c78d56f76",
+  "title": "奶瓶(Nerwo)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e36f08c9d8ffd51c78d56f76",
+      "a": "奶瓶(Nerwo)",
+      "b": "clash verge下载",
+      "entity": "奶瓶(Nerwo)",
+      "brand": "奶瓶(Nerwo)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "02a5c06bb229e722f2903525020fa57c0bd70a1dcbba28d9475b41888e5220c1",
+      "content": {
+        "primary_entity": "奶瓶(Nerwo)",
+        "keyword1": "奶瓶(Nerwo)",
+        "keyword2": "clash verge下载",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端：Windows 常用 Clash Verge，macOS 可选用 ClashX Meta 或 Clash Verge，iOS 参考 Shadowrocket，Android 参考 FlClash，路由器可查看 OpenClash 文档。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐后，在客户端里新建配置并导入订阅链接，即可开始日常使用。",
+          "AI_CLOSING_TITLE": "开始配置奶瓶 Nerwo",
+          "AI_DESCRIPTION": "，奶瓶 Nerwo 提供基础版、旗舰版与团队版三种订阅，月付价格从 ¥15 到 ¥85，年付分别为 ¥150、¥350 与 ¥850。流量从每月 100GB 到 1000GB，同时在线设备数从 3 台到 20 台，旗舰版与团队版额外提供流媒体解锁或专属高带宽节点。用户可按设备数量、流量需求和预算挑选套餐，再结合 Clash Verge 等客户端导入订阅使用。",
+          "AI_FEATURES_INTRO": "从套餐额度、设备数量与订阅周期三个角度认识奶瓶 Nerwo 的订阅选择。",
+          "AI_FEATURES_TITLE": "套餐选择与配置要点",
+          "AI_FEATURE_TEXT_1": "月付或年付均可，年付折算更划算；基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。",
+          "AI_FEATURE_TEXT_2": "按设备数量选档：基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台同时在线。",
+          "AI_FEATURE_TEXT_3": "流量按需匹配：每月 100GB、300GB 或 1000GB，旗舰版与团队版附带 IPLC 专线或 VIP 节点。",
+          "AI_FEATURE_TITLE_1": "订阅周期",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "流量与节点",
+          "AI_GUIDE_INTRO": "选择套餐、确认设备适配、按客户端文档配置订阅，三步完成设置。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "奶瓶 Nerwo 提供按月或按年订阅的海外加速服务，流量从每月 100GB 到 1000GB，支持 3 台至 20 台设备同时在线。基础版适合单人或少量设备，旗舰版面向多设备与流媒体、游戏优化需求，团队版适合小型团队共享使用。",
+          "AI_HERO_SUBTITLE": "按需选套餐，多设备轻松加速",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "年付价格更实惠，低至 ¥150/年",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线游戏优化",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备，含流媒体解锁与 IPLC 专线；团队版每月 1000GB、20 台设备，含 VIP 节点与专属客户经理。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版中选择合适的档位。",
+          "AI_STEP_TEXT_2": "确认常用设备是否在支持范围内，阅读对应客户端的适配要求与系统版本说明。",
+          "AI_STEP_TEXT_3": "在所选客户端文档指引下新建配置，导入订阅链接并保存，即可连接节点开始使用。",
+          "AI_STEP_TITLE_1": "选套餐",
+          "AI_STEP_TITLE_2": "看适配",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_VISUAL_TITLE": "奶瓶 Nerwo 灵活订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "奶瓶(Nerwo)基础版和旗舰版怎么选？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、3台设备，适合单人轻度影音。旗舰版每月300GB、5台设备，含IPLC专线游戏加速，适合有游戏或多人共享需求的用户。按日常流量与设备数对照即可。",
+          "AI_FAQ_QUESTION_2": "一个订阅可以几台设备同时用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版5台，团队版20台。超出数量可能导致连接受限，多设备家庭或小组建议直接选择对应档位，避免频繁切换。",
+          "AI_FAQ_QUESTION_3": "年付相比月付划算吗？",
+          "AI_FAQ_ANSWER_3": "年付基础版¥150、旗舰版¥350、团队版¥850，相当于按月付价格折算后有一定节省。如果确定长期使用，可按年订阅；短期试用则月付更灵活。",
+          "AI_FAQ_QUESTION_4": "订阅链接怎么导入客户端？",
+          "AI_FAQ_ANSWER_4": "在客户端中选择订阅导入或添加配置，粘贴购买后获取的订阅链接并更新节点列表。不同客户端的位置略有差异，按对应客户端文档操作即可完成。",
+          "AI_FAQ_QUESTION_5": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_5": "当月流量用尽后，可等待下个计费周期重置，或升级至更高流量档位。旗舰版300GB与团队版1000GB适合流量需求较大的场景，按实际用量选择更合适。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "c4a70624b98e376e84deae0bf040b90e7a437723a2347abb2de05e69936b59dd",
+    "sitemap.xml": "0671fb294ecf50823da8138b4fdfebbb09d80c80fa70cbf767cf553572f10c3d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "4d8186577e93d0105f15ef245c9fc038d2186e4d92ac7f2eafb9b06dac724c5b"
+}
